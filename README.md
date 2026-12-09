@@ -1,4 +1,10 @@
 # AI 影视创作教程
 
-- [《AI 短剧剧本创作》教材版](ai-short-drama-scriptwriting-textbook.pdf)
-- [《李白特化版 4.0 · 从剧本到 Prompt》使用手册](libai-director-prompt-manual.pdf)
+这里收录面向 AI 短剧创作者、编剧和导演的中文资料，覆盖从设计一集故事，到把剧本转成可执行的分镜与视频 Prompt 的两个阶段。
+
+| 资料 | 适合什么时候看 |
+| --- | --- |
+| [《AI 短剧剧本创作》教材版](ai-short-drama-scriptwriting-textbook.pdf) | 从人物目标、冲突和场景入手，梳理一集短剧的结构与关键变化。 |
+| [AI 影视导演 Skill · 标准版使用指南](SKILL-GUIDE.md) | 已有剧本或创作简报，需要确定表演、走位、镜头和连续性，并产出可交给视频生成模型的 Prompt。 |
+
+初次接触 AI 短剧，可以先用教材完成一集的故事设计，再选其中一场，用标准版指南把它拆成可生成的镜头。
